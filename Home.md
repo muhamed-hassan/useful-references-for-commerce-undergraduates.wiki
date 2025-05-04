@@ -16,6 +16,8 @@
 
 * [Feasibility study - wiki](https://en.wikipedia.org/wiki/Feasibility_study)
 
+* [Commercial law - wiki](https://en.wikipedia.org/wiki/Commercial_law)
+
 * [Management information system - wiki](https://en.wikipedia.org/wiki/Management_information_system)
 
 * [E-commerce - wiki](https://en.wikipedia.org/wiki/E-commerce)
