@@ -12,7 +12,7 @@
 
 * [Sales - wiki](https://en.wikipedia.org/wiki/Sales)
 
-* [E-commerce](https://en.wikipedia.org/wiki/E-commerce)
+* [E-commerce - wiki](https://en.wikipedia.org/wiki/E-commerce)
 
 * [Operations research - wiki](https://en.wikipedia.org/wiki/Operations_research)
   - [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
