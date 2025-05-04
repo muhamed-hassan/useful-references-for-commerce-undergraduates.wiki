@@ -17,3 +17,5 @@
 ***
 
 ![featured-image-1](https://github.com/user-attachments/assets/0c30e231-a682-4281-bd8a-6b98ca25afbd)
+
+![core-banking-solutions-scaled](https://github.com/user-attachments/assets/6cd1a31b-023c-4980-867a-5d4b93ea33a6)
