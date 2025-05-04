@@ -12,6 +12,8 @@
 
 * [Sales - wiki](https://en.wikipedia.org/wiki/Sales)
 
+* [E-commerce](https://en.wikipedia.org/wiki/E-commerce)
+
 * [Operations research - wiki](https://en.wikipedia.org/wiki/Operations_research)
   - [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
   - [Operations Research. An Introduction](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
