@@ -12,6 +12,10 @@
 
 * [Sales - wiki](https://en.wikipedia.org/wiki/Sales)
 
+* [Insurance - wiki](https://en.wikipedia.org/wiki/Insurance)
+
+* [Management information system - wiki](https://en.wikipedia.org/wiki/Management_information_system)
+
 * [E-commerce - wiki](https://en.wikipedia.org/wiki/E-commerce)
 
 * [Operations research - wiki](https://en.wikipedia.org/wiki/Operations_research)
