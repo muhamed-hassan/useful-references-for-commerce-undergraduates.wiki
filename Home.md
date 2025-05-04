@@ -14,6 +14,8 @@
 
 * [Insurance - wiki](https://en.wikipedia.org/wiki/Insurance)
 
+* [Feasibility study - wiki](https://en.wikipedia.org/wiki/Feasibility_study)
+
 * [Management information system - wiki](https://en.wikipedia.org/wiki/Management_information_system)
 
 * [E-commerce - wiki](https://en.wikipedia.org/wiki/E-commerce)
