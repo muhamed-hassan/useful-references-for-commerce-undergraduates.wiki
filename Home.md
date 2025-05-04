@@ -3,3 +3,14 @@
 * [Economy - wiki](https://en.wikipedia.org/wiki/Economy)
   - [The World Economy. Geography, Business, Development](https://drive.google.com/file/d/1iW1hOaorZ_AqzUQvzEIFfePqoJB7VWfd/view?usp=share_link)
   - [The Economy Today](https://drive.google.com/file/d/1ye40CjeG26ZSix8I5dX8dg6qOVykCNOx/view?usp=share_link)
+
+* [Operations research - wiki](https://en.wikipedia.org/wiki/Operations_research)
+  - [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
+  - [Operations Research. An Introduction](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
+
+* [Statistics - wiki](https://en.wikipedia.org/wiki/Statistics)
+  - [Statistics - wikibook](https://en.wikibooks.org/wiki/Statistics)
+  - [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
+
+* [Extra references in mathematics](https://github.com/muhamed-hassan/references-in-mathematics/wiki/Suggested-references) **`if needed`**
+
