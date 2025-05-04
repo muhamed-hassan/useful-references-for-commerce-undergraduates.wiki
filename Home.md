@@ -14,3 +14,4 @@
 
 * [Extra references in mathematics](https://github.com/muhamed-hassan/references-in-mathematics/wiki/Suggested-references) **`if needed`**
 
+![featured-image-1](https://github.com/user-attachments/assets/0c30e231-a682-4281-bd8a-6b98ca25afbd)
