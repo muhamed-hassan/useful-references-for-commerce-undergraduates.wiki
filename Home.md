@@ -28,10 +28,6 @@
   - [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
   - [Operations Research. An Introduction](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
 
-* [Statistics - wiki](https://en.wikipedia.org/wiki/Statistics)
-  - [Statistics - wikibook](https://en.wikibooks.org/wiki/Statistics)
-  - [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
-
 * [Extra references in mathematics](https://github.com/muhamed-hassan/references-in-mathematics/wiki/Suggested-references) **`if needed`**
 
 ***
