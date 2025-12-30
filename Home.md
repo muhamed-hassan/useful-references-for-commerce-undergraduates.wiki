@@ -1,3 +1,13 @@
+![221236297-bc509e88-b990-4b18-bb63-72c6356cc799](https://github.com/user-attachments/assets/1a70ff62-7272-4bd1-93e6-327dd1ef49a2)
+
+***
+
+![219616702-d5e6b908-d42f-4a61-8b60-4de123a74700](https://github.com/user-attachments/assets/2cf091d4-5481-437a-93ff-acd8d9130b8b)
+
+![219616674-9a8729ad-528d-42dd-8fa7-2dd478f66c45](https://github.com/user-attachments/assets/0a82544e-a9a4-4bd4-989a-357dd983283b)
+
+***
+
 # Suggested references:
 
 * [Accounting](https://github.com/muhamed-hassan/references-in-accounting)
