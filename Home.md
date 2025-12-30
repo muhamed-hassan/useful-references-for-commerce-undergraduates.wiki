@@ -10,7 +10,29 @@
 
 # Suggested references:
 
-* [Accounting](https://github.com/muhamed-hassan/references-in-accounting)
+* [Accounting - wiki](https://en.wikipedia.org/wiki/Accounting)
+  - [Introduction to Financial Accounting](https://drive.google.com/file/d/1x2TDXeCu1ZwO5_HcpGxeMk8jm97f3vjt/view?usp=share_link)
+  - [General journal - wiki](https://en.wikipedia.org/wiki/General_journal)
+  - [General ledger - wiki](https://en.wikipedia.org/wiki/General_ledger)
+  - [Trial balance - wiki](https://en.wikipedia.org/wiki/Trial_balance)
+  - [Adjusting entries - wiki](https://en.wikipedia.org/wiki/Adjusting_entries)
+  - [Financial statement - wiki](https://en.wikipedia.org/wiki/Financial_statement)
+  - [Financial statement analysis - wiki](https://en.wikipedia.org/wiki/Financial_statement_analysis)
+
+* [Management accounting - wiki](https://en.wikipedia.org/wiki/Management_accounting)
+  - [Managerial Accounting: Tools for Business Decision Making](https://drive.google.com/file/d/11rGh-UH8gN-IQd843brTzFLE8dAtydxR/view?usp=sharing)
+  - [Inventory management - wiki](https://en.wikipedia.org/wiki/Field_inventory_management)
+  - [Cost Accounting - A Managerial Emphasis](https://github.com/user-attachments/files/24377112/Cost.Accounting.-.A.Managerial.Emphasis.14e.pdf)
+  - [Controllership, The Work of the Managerial Accountant](https://github.com/user-attachments/files/24377116/Controllership.The.Work.of.the.Managerial.Accountant.pdf)
+
+* [Finance - wiki](https://en.wikipedia.org/wiki/Finance)
+  - [Principles of Finance - wikibook](https://en.wikibooks.org/wiki/Principles_of_Finance)
+  - [Finance](https://drive.google.com/file/d/1AGFy7PJ7gZko6YkKkM3GvkxHHcYyv8Si/view?usp=share_link)
+  - [Securities - wiki](https://en.wikipedia.org/wiki/Security_(finance))
+  - [Banking - wiki](https://en.wikipedia.org/wiki/Bank)
+
+* [Auditing - wiki](https://en.wikipedia.org/wiki/Audit)
+  - [Auditing & Assurance Services](https://drive.google.com/file/d/1MjjhOZQLiXjwsCxxUoMc2ly6_BWXZR8F/view?usp=sharing)
 
 * [Economy - wiki](https://en.wikipedia.org/wiki/Economy)
   - [The World Economy. Geography, Business, Development](https://drive.google.com/file/d/1iW1hOaorZ_AqzUQvzEIFfePqoJB7VWfd/view?usp=share_link)
