@@ -50,12 +50,12 @@ There is nothing called an accounting-firm that manages the accounting-system of
 
 Please note that there is nothing called a freelance (private) accountant as the case in small accounting-offices as well, however due to current economical conditions, we can find that the graduates of faculty of commerce working LEGALLY as specialized officers in military and police. Unfortunately they should have a [place](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Supporting-cubes-of-organization#legal-affairs-unit-department) in such [corporation](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#organization-chart)s when they do exist.
 
-### Sample of large accounting firms across the globe that are called the big 4:
+### Sample of large bullshit 💩 accounting firms across the globe that are called the big 4:
 
-![Deloitte-logo](https://github.com/user-attachments/assets/c55f25c2-f3f3-415e-b07e-60820200083e)
+![375303918-c55f25c2-f3f3-415e-b07e-60820200083e](https://github.com/user-attachments/assets/6c7f326f-7a76-4e61-9317-e3101ace336c)
 
-![EY_Logo_Beam_Tag_Horizontal_RGB_OffBlack_Yellow](https://github.com/user-attachments/assets/878003ce-a7d6-4070-b59e-1df5a3818213)
+![375303922-878003ce-a7d6-4070-b59e-1df5a3818213](https://github.com/user-attachments/assets/f2cdb714-b042-403a-9d08-63596d336ddd)
 
-![KPMG_logo svg](https://github.com/user-attachments/assets/5f76ca43-c667-4194-afb8-58fafac4b546)
+![375303928-5f76ca43-c667-4194-afb8-58fafac4b546](https://github.com/user-attachments/assets/3bbb008f-a9be-4115-9cb4-2d4cc5defd81)
 
-![PricewaterhouseCoopers_Logo svg](https://github.com/user-attachments/assets/5f6ca2bc-40c7-4cf5-b46b-509f638da720)
+![375303941-5f6ca2bc-40c7-4cf5-b46b-509f638da720](https://github.com/user-attachments/assets/96cb82a0-a5ac-4152-b1d2-6046a24e9426)
