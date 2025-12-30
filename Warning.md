@@ -2,7 +2,7 @@ Do not buy/sell **`FAKE`** money from currency-exchange-shops ⚠  using their f
 
 **`FYI:`** The local currency in your country is sufficient.
 
-![qm2p78qapgvkvk2fa04vata6fsqppvwa](https://github.com/user-attachments/assets/3beeedb7-7db4-4f09-8faa-2ce20c6cc5a6)
+![420660252-3beeedb7-7db4-4f09-8faa-2ce20c6cc5a6](https://github.com/user-attachments/assets/382f800d-7208-486f-9854-6fa6f3ebf076)
 
 ***
 
