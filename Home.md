@@ -66,3 +66,4 @@
 
 ![infografico-02](https://github.com/user-attachments/assets/2ba25698-dc6f-4d5a-80ad-fec005c0ea82)
 
+![core-banking-solutions-1024x805](https://github.com/user-attachments/assets/444977b8-01cf-4bd6-ac6b-10d7cfa7ec3a)
