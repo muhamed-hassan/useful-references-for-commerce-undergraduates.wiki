@@ -38,7 +38,7 @@ So a legal economical entities have to be built via a government per country in 
 
 * Metal form
 
-So be aware of miserable-shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ that get invented via countryside savage dogs which destabilizes a country's economic system that is known of [`crypto- currencies`](https://github.com/muhamed-hassan/references-in-accounting/wiki/crypto%E2%80%90-currencies-%E2%98%A0-%F0%9F%92%A9-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-%F0%9F%9B%A1-%E2%9A%A0-%F0%9F%9A%AB-%E2%9D%8C).
+So be aware of miserable-shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ that get invented via countryside savage dogs which destabilizes a country's economic system that is known of [`crypto- currencies`](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Cryptocurrency).
 
 ***
 
